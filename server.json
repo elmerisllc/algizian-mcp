@@ -1,0 +1,34 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.algizian/algizian",
+  "title": "Algizian",
+  "description": "Manage Algizian OAuth tenants, users and sign-in providers; read the docs without signing in.",
+  "version": "1.0.2",
+  "websiteUrl": "https://algizian.com",
+  "icons": [
+    {
+      "src": "https://algizian.com/apple-touch-icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "180x180"
+      ]
+    },
+    {
+      "src": "https://algizian.com/algizian.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://id.algizian.com/mcp"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/elmerisllc/algizian-mcp",
+    "source": "github"
+  }
+}
